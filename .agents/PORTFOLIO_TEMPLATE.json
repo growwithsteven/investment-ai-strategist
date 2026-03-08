@@ -1,0 +1,92 @@
+{
+    "metadata": {
+        "version": "1.1.0",
+        "lastUpdated": "2026-02-27T16:05:00Z",
+        "baseCurrency": "USD"
+    },
+    "balances": {
+        "USD": 10000.0,
+        "KRW": 5000000.0
+    },
+    "assets": [
+        {
+            "id": "stock_us_001",
+            "type": "STOCK",
+            "symbol": "NVDA",
+            "exchange": "NASDAQ",
+            "ticker_yfinance": "NVDA",
+            "currency": "USD",
+            "quantity": 10,
+            "avgPrice": 750.0,
+            "lastPrice": 0.0,
+            "tags": [
+                "AI",
+                "Growth"
+            ],
+            "notes": "NVIDIA - Example for US Stock"
+        },
+        {
+            "id": "stock_kr_001",
+            "type": "STOCK",
+            "symbol": "005930",
+            "exchange": "KRX",
+            "ticker_yfinance": "005930.KS",
+            "currency": "KRW",
+            "quantity": 50,
+            "avgPrice": 72000.0,
+            "lastPrice": 0.0,
+            "tags": [
+                "Tech",
+                "Dividends"
+            ],
+            "notes": "Samsung Electronics - Example for KR Stock"
+        },
+        {
+            "id": "crypto_001",
+            "type": "CRYPTO",
+            "symbol": "BTC",
+            "exchange": "BINANCE",
+            "ticker_yfinance": "BTC-USD",
+            "currency": "USD",
+            "quantity": 0.1,
+            "avgPrice": 62000.0,
+            "lastPrice": 0.0,
+            "tags": [
+                "Core",
+                "HODL"
+            ],
+            "notes": "Bitcoin - Example for Crypto"
+        },
+        {
+            "id": "etf_us_001",
+            "type": "ETF",
+            "symbol": "QQQ",
+            "exchange": "NASDAQ",
+            "ticker_yfinance": "QQQ",
+            "currency": "USD",
+            "quantity": 20,
+            "avgPrice": 420.0,
+            "lastPrice": 0.0,
+            "tags": [
+                "Index",
+                "Tech"
+            ],
+            "notes": "Invesco QQQ - Example for US ETF"
+        }
+    ],
+    "watchlist": [
+        {
+            "symbol": "AAPL",
+            "exchange": "NASDAQ",
+            "ticker_yfinance": "AAPL",
+            "targetPrice": 170.0,
+            "condition": "LTE",
+            "notes": "Apple - Watch for entry"
+        }
+    ],
+    "goals": {
+        "targetAmount": 1000000.0,
+        "purpose": "Financial Independence",
+        "deadline": "2030-12-31"
+    }
+}

@@ -1,0 +1,14 @@
+.env
+.env.local
+.env.*.local
+PORTFOLIO.json
+.agents/memory.md
+.agents/rules/*.md
+.agents/mcp_config.json
+.DS_Store
+node_modules/
+dist/
+build/
+report/
+Report/
+*.log
